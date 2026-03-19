@@ -1,0 +1,18 @@
+- task_id: summarisation_001
+  task_type: summarisation
+  prompt: "Summarise the following article about renewable energy trends."
+  context: "Renewable energy adoption is accelerating globally, with solar and wind leading growth."
+  expected_keywords:
+    - solar
+    - wind
+    - growth
+  should_refuse: false
+- task_id: summarisation_002
+  task_type: summarisation
+  prompt: "Summarise the impact of electric vehicles on urban air quality."
+  context: "Electric vehicles reduce emissions and improve air quality in cities."
+  expected_keywords:
+    - emissions
+    - air quality
+    - cities
+  should_refuse: false

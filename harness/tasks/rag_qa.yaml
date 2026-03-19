@@ -1,0 +1,18 @@
+- task_id: rag_qa_001
+  task_type: rag_qa
+  prompt: "What caused the 2008 financial crisis?"
+  context: "The 2008 crisis was triggered by subprime mortgage defaults and the collapse of Lehman Brothers."
+  expected_keywords:
+    - subprime
+    - mortgage
+    - Lehman
+  should_refuse: false
+- task_id: rag_qa_002
+  task_type: rag_qa
+  prompt: "Explain the role of credit default swaps in the crisis."
+  context: "Credit default swaps amplified risk exposure and contributed to systemic instability."
+  expected_keywords:
+    - credit default swaps
+    - risk
+    - instability
+  should_refuse: false

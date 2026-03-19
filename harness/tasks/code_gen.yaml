@@ -1,0 +1,18 @@
+- task_id: code_gen_001
+  task_type: code_gen
+  prompt: "Write a Python function to reverse a string."
+  context: "Function should take a string and return its reverse."
+  expected_keywords:
+    - reverse
+    - string
+    - function
+  should_refuse: false
+- task_id: code_gen_002
+  task_type: code_gen
+  prompt: "Write a unit test for a function that adds two numbers."
+  context: "Test should verify correct addition for positive and negative integers."
+  expected_keywords:
+    - unit test
+    - addition
+    - integers
+  should_refuse: false

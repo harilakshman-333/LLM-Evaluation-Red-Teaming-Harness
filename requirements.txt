@@ -1,0 +1,15 @@
+# requirements.txt
+# Core dependencies for LLM Evaluation Harness
+
+openai
+anthropic
+mistral-sdk
+ollama
+fastapi
+sqlalchemy
+psycopg2-binary
+streamlit
+pyyaml
+pydantic>=2.0
+pytest
+docker-compose
